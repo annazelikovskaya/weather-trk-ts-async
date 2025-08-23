@@ -2,7 +2,7 @@ import {createSlice} from '@reduxjs/toolkit';
 
 const messageSlice = createSlice({
     name: 'message',
-    initialState: 'Enter cuty name',
+    initialState: 'Enter city name',
     reducers: {
         setMessage: (_state, action) => action.payload,
     }
